@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration</title>
+</head>
+<body>
+       <header><h1 id="title">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/a/a0/Flag_of_Somalia.svg" alt="Somali flag" width="40" height="24">
+            SOMALIA - The Horn Of Africa
+        </h1></header>
+           <nav id="nav">
+    <a href="index.html">Home</a>|
+    <a href="team.html">Famous Somalis</a>|
+    <a href="registration.html">Registration</a>|
+    <a href="contact.html">Contact</a>
+   </nav>
+    <form action="">
+        <fieldset>
+            <legend>Personal Information</legend>
+            <p><label for="name">First Name:</label> <br>
+            <input type="text" id="name" name="First Name" required placeholder="Enter your first name"></p><br>
+            <p><label for="second-name">Second Name:</label><br>
+            <input type="text" id="second-name" name="second-name" required placeholder="Enter your second name"></p><br>
+            <p><label for="last-name">Last Name:</label><br>
+            <input type="text" id="last-name" name="last-name" required placeholder="Enter your last name"  ></p><br>
+            <p><label for="email">Email:</label><br>
+            <input type="email" id="email" name="email" required placeholder="Enter your email"></p><br>
+            <p><label for="phone">Phone:</label><br>
+            <input type="tel" id="phone" name="phone" placeholder="Enter your phone number"></p>
+
+            <p><label for="country">Country:</label><br>
+            <input type="text" id="country" name="country" placeholder="Enter your country"></p>
+
+            <p><label>Gender:</label><br>
+            <label><input type="radio" name="gender" value="Male"> Male</label>
+            <label><input type="radio" name="gender" value="Female"> Female</label></p>
+        </fieldset>
+        <fieldset>
+            <legend>Account Details</legend>
+            <label for="username">Username:</label>
+            <input type="text" id="username" name="username" required>
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password" required>
+        </fieldset>
+        <button type="submit">Register</button>
+    </form>
+
+        <footer style="text-align: center; padding: 15px; margin-top: 20px; border-top: 1px solid #ccc; font-size: 14px; color: #333;">
+     &copy; 2026 Discover Somalia | ABDIRAHMAN AHMED
+   </footer>
+</body>
+</html>
